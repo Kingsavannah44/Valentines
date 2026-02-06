@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Will You Be My Valentine?</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <div class="container">
+      <div class="valentine-card" id="valentineCard">
+        <div class="card-content">
+          <div class="heart-icon">❤️</div>
+          <h1 class="title">Hey my love</h1>
+          <p class="message">Will you be my Valentine?</p>
+
+          <div class="buttons-container">
+            <button class="btn btn-yes" id="yesBtn" onclick="handleYes()">
+              YES 💖
+            </button>
+            <button class="btn btn-no" id="noBtn" onmouseover="moveNoButton()">
+              NO 😅
+            </button>
+          </div>
+          <div class="signature">kingsavannah44 ❤️</div>
+        </div>
+      </div>
+
+      <div
+        class="success-container"
+        id="successContainer"
+        style="display: none"
+      >
+        <div class="success-content">
+          <div class="success-hearts">💕 💕 💕</div>
+          <h1 class="success-title">Thanks love 🥳</h1>
+          <p class="success-message">
+            I may not be the richest man but I'm willing to give you all of me
+            and do my best because you deserve my love. I can't wait to spend
+            Valentine's Day with you beautiful.
+            💕 I love you Kay ❤️
+          </p>
+          <div class="success-heart">❤️</div>
+        </div>
+      </div>
+    </div>
+
+    <audio id="romanticSong" preload="auto">
+      <source src="romantic.mp3" type="audio/mpeg" />
+    </audio>
+
+    <canvas id="confettiCanvas"></canvas>
+
+    <!-- Vinyl Record Image -->
+    <div class="vinyl-container" id="vinylContainer">
+        <img src="vinyl.png" alt="Vinyl Record" class="vinyl-image" id="vinylImage">
+        <button class="vinyl-pause-btn" id="vinylPauseBtn" onclick="toggleMusic()">⏸️</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
